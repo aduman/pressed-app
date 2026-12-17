@@ -2,12 +2,12 @@ PRESSED / SECOND IMPRESSIONS / SEPTEMBER 2026
 
 Start with pressed-media-kit.pdf for the illustrated introduction.
 
-images/ contains six full-size digital prints, three source photographs,
-three side-by-side comparisons and the Pressed app icon.
+images/ contains four full-size digital prints, two source photographs,
+two side-by-side comparisons and the Pressed app icon.
 screenshots/ contains three native English iPhone/iPad interface captures.
-recipes/ contains the six individual .pressed settings files.
+recipes/ contains the four individual .pressed settings files.
 video/ contains the 24-second silent before/after presentation.
-social/ contains six 1080x1350 artwork plates, fitted without cropping.
+social/ contains four 1080x1350 artwork plates, fitted without cropping.
 
 Read image-captions-and-use.md for credits, source links and editorial use.
 Product descriptions and dated pricing are in facts-and-descriptions.md.
